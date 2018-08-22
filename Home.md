@@ -32,7 +32,7 @@ Currently many banks are struggling to put the trade information needed to suppo
 https://rtdata.dtcc.com/gtr/
 
 It was possible to extract data from here using a slow manual process which resulted in extract data set for rates only. 
-We created a data set from 1/7/16 to 1/7/17 but nothing has been added since then
+We created a data set from 1/7/16 to 1/7/17 but nothing has been added since then. Process followed was based on steps show in DTCC data section below
 
 ### What are we trying to build?
 
@@ -45,14 +45,30 @@ Cameron wrote some code to go through the trade data and produce a summary of mo
 I then took this and manually converted into Risk Factor modellability which was used in HSBCs risk factor assessment. This ultimately resulted in a capital assessment
 
 I produced some summaries like this 
-
+![pic1](https://github.com/TedRees/FRTB-NMRF/blob/master/pic1.png)
  
-Rule is based on 
+Rule is based on following text lifted from the reg
 The IMA model requirements of the January 2016 standard permit a bank to include a risk factor in an internal model if there are at least 24 “real price observations” of the value of the risk factor over the previous 12 months, with no more than a one-month gap between any two observations.
 
- 
- 
- 
+## DTCC Data examples
+
+This is the process we followed to get some data
+
+Step 1 - go to the search section and make a selection. 
+
+![pic2](https://github.com/TedRees/FRTB-NMRF/blob/master/pic2.png)
+
+This sets up a background task which can be viewed in the bottom left window on the home screen
+
+![pic3](https://github.com/TedRees/FRTB-NMRF/blob/master/pic3.png)
+
+The extracted file looks like this
+
+![pic4](https://github.com/TedRees/FRTB-NMRF/blob/master/pic4.png)
+
+Individual records look like this. Highlighted fields are the ones we mainly used
+
+![pic5](https://github.com/TedRees/FRTB-NMRF/blob/master/pic5.png)
 
 
 
